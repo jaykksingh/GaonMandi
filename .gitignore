@@ -11,6 +11,9 @@ playwright-report/
 *.tsbuildinfo
 .DS_Store
 
+# Checker packages for offline install; never committed
+/third_party/
+
 # Local env files (keep .env.example)
 .env
 .env.*

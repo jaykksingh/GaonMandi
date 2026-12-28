@@ -43,6 +43,7 @@ export default [
   {
     ignores: [
       "**/node_modules/**",
+      "third_party/**",
       "**/dist/**",
       "**/build/**",
       "**/.next/**",

@@ -5,3 +5,4 @@ docs/
 **/dist/
 *.md
 .claude/
+third_party/
